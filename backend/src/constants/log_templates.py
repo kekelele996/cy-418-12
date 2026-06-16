@@ -31,5 +31,12 @@ LOG_TEMPLATES = {
     "JWT_VERIFY": "JWT verify",
     "CELERY_SUBMIT": "Celery[review_task_id={review_task_id}] submit",
     "CELERY_DONE": "Celery[review_task_id={review_task_id}] done",
+    "RULE_LIST": "Rule list count={count} enabled_only={enabled_only}",
+    "RULE_NOT_FOUND": "Rule[id={rule_id}] not found",
+    "RULE_DUPLICATE": "Rule[keyword={keyword}] duplicate",
+    "RULE_CREATE": "Rule[id={id},keyword={keyword}] created",
+    "RULE_UPDATE": "Rule[id={id},keyword={keyword}] updated",
+    "RULE_DELETE": "Rule[id={id},keyword={keyword}] deleted",
+    "RULE_INIT": "Rule initialized with {count} default rules",
 }
 
